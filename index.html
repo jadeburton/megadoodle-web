@@ -39,11 +39,6 @@
     width: min(300px, 70vw);
     height: auto;
   }
-  .tagline {
-    margin: -16px 0 0;
-    font-size: 18px;
-    line-height: 1.4;
-  }
   .store { display: inline-block; }
   .store img {
     display: block;
@@ -51,24 +46,18 @@
     width: auto;
   }
   .store[aria-disabled="true"] img { opacity: 0.45; }
-  .store-note {
-    margin: 10px 0 0;
-    font-size: 14px;
-  }
 </style>
 </head>
 <body>
   <h1><img class="logo" src="images/logo.png" alt="Megadoodle"></h1>
-  <p class="tagline">One giant canvas, drawn together, pixel by pixel.</p>
   <div>
     <!--
       Once the app is listed again: set href="https://apps.apple.com/app/id1342868469",
-      remove aria-disabled, and delete the note below.
+      and remove aria-disabled.
     -->
     <a class="store" aria-disabled="true">
       <img src="images/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
-    <p class="store-note">Coming back to the App Store soon.</p>
   </div>
 </body>
 </html>
